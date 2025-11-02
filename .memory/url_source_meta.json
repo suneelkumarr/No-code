@@ -1,0 +1,344 @@
+{
+  "_source_id": 47,
+  "sources": {
+    "Visual Development Environments Analysis": {
+      "https://www.figma.com/blog/figma-pattern-library/": {
+        "id": 1,
+        "publisher": "Figma Inc.",
+        "url": "https://www.figma.com/blog/figma-pattern-library/",
+        "title": "The Making of the Figma Pattern Library",
+        "info": "Comprehensive information about Figma's pattern library architecture, UX design patterns, component systems, and technical implementation approaches including 680+ tokens, 22 component sets, and 670+ component variants. Details on shared language with variables, automated consistency with APIs, and collaborative approach between designers and engineers."
+      },
+      "https://www.figma.com/blog/design-systems-101-what-is-a-design-system/": {
+        "id": 2,
+        "publisher": "Figma Inc.",
+        "url": "https://www.figma.com/blog/design-systems-101-what-is-a-design-system/",
+        "title": "Design System 101: What is a design system?",
+        "info": "Detailed explanation of design systems, component libraries vs pattern libraries, and technical architecture. Covers visual language, accessibility guidelines, standardization of styles and variables, and historical context of design systems development."
+      },
+      "https://helpx.adobe.com/xd/help/design-systems.html": {
+        "id": 3,
+        "publisher": "Adobe Inc.",
+        "url": "https://helpx.adobe.com/xd/help/design-systems.html",
+        "title": "Design Systems with Creative Cloud Libraries",
+        "info": "Technical documentation on Adobe XD's design system architecture, Creative Cloud Libraries implementation, component management, and collaboration features. Details on centralized asset management, cross-application integration, and design-to-development workflows."
+      },
+      "https://unity.com/features/unity-visual-scripting": {
+        "id": 4,
+        "publisher": "Unity Technologies",
+        "url": "https://unity.com/features/unity-visual-scripting",
+        "title": "Unity Visual Scripting",
+        "info": "Information about Unity's visual scripting system, drag-and-drop components, node-based architecture, and visual development environment. Covers Script Graphs, State Graphs, live editing capabilities, and codebase compatibility features."
+      },
+      "https://www.pencilandpaper.io/articles/ux-pattern-drag-and-drop": {
+        "id": 5,
+        "publisher": "Pencil & Paper",
+        "url": "https://www.pencilandpaper.io/articles/ux-pattern-drag-and-drop",
+        "title": "Drag & Drop UX Design Best Practices",
+        "info": "Comprehensive guide on drag-and-drop UX patterns, interaction types (move, reorder, resize, power user manipulation), workflow states, best practices for affordance, and technical implementation considerations including accessibility and mobile optimization."
+      },
+      "https://www.canva.com/solutions/team-collaboration-tools/": {
+        "id": 6,
+        "publisher": "Canva Pty Ltd",
+        "url": "https://www.canva.com/solutions/team-collaboration-tools/",
+        "title": "Visual collaboration tools to improve creative workflows",
+        "info": "Canva's team collaboration features, template systems, drag-and-drop architecture, and technical implementation approaches. Details on 1TB storage per team member, 600,000+ templates, real-time collaboration, and workflow management capabilities."
+      },
+      "https://www.canva.com/magic-design/": {
+        "id": 7,
+        "publisher": "Canva Pty Ltd",
+        "url": "https://www.canva.com/magic-design/",
+        "title": "Magic Design™: Free Online AI Design Tool",
+        "info": "Canva's Magic Design AI system, template systems, and visual design workflows using generative AI technology. Covers AI-powered design generation, brand kit integration, and on-brand design automation."
+      },
+      "https://miro.com/compare/miro-vs-figma/": {
+        "id": 8,
+        "publisher": "Miro",
+        "url": "https://miro.com/compare/miro-vs-figma/",
+        "title": "Miro vs. Figma | 2025",
+        "info": "Comparative analysis between Miro and Figma, focusing on enterprise features, visual collaboration approaches, and architectural differences. Details on Miro's AI Innovation Workspace, 150+ integrations, and enterprise security capabilities."
+      },
+      "https://docs.unity3d.com/6000.2/Documentation/Manual/UIE-Drag-Events.html": {
+        "id": 9,
+        "publisher": "Unity Technologies",
+        "url": "https://docs.unity3d.com/6000.2/Documentation/Manual/UIE-Drag-Events.html",
+        "title": "Drag-and-drop events - Unity - Manual",
+        "info": "Technical documentation on Unity's drag-and-drop event system implementation for UI elements, including Draggable and Droppable visual elements, event types, and drag-and-drop process architecture."
+      },
+      "https://www.imaginarycloud.com/blog/figma-vs-adobe-xd-main-differences": {
+        "id": 10,
+        "publisher": "Imaginary Cloud",
+        "url": "https://www.imaginarycloud.com/blog/figma-vs-adobe-xd-main-differences",
+        "title": "Figma vs Adobe XD: main differences",
+        "info": "Detailed comparison between Figma and Adobe XD focusing on technical differences, collaboration features, and architectural approaches. Covers platform differences, prototyping capabilities, developer handoff, and plugin ecosystems."
+      }
+    },
+    "AI/ML Technologies and Trends 2025": {
+      "https://www.sciencedirect.com/science/article/pii/S240595952500133X": {
+        "id": 11,
+        "publisher": "Elsevier - ICT Express",
+        "url": "https://www.sciencedirect.com/science/article/pii/S240595952500133X",
+        "title": "Reasoning beyond limits: Advances and open problems for LLMs",
+        "info": "Comprehensive review of LLM reasoning capabilities between 2023-2025, covering breakthroughs in generative reasoning, state-of-the-art models (DeepSeek-R1, OpenAI o1/o3, GPT-4o), and future research directions including multi-step reasoning, robustness improvements, and structured prompting techniques"
+      },
+      "https://magazine.sebastianraschka.com/p/llm-research-papers-2025-list-one": {
+        "id": 12,
+        "publisher": "Sebastian Raschka",
+        "url": "https://magazine.sebastianraschka.com/p/llm-research-papers-2025-list-one",
+        "title": "LLM Research Papers: The 2025 List (January to June)",
+        "info": "Curated list of over 200 LLM research papers from Jan-June 2025, organized by categories including Training Reasoning Models, Reinforcement Learning Methods, Inference-Time Scaling, and Multimodal & Vision-Language Models, with detailed analysis of state-of-the-art developments"
+      },
+      "https://www.ayadata.ai/multimodal-ai-breaking-down-barriers-between-text-image-audio-and-video/": {
+        "id": 13,
+        "publisher": "Aya Data",
+        "url": "https://www.ayadata.ai/multimodal-ai-breaking-down-barriers-between-text-image-audio-and-video/",
+        "title": "Multimodal AI: Breaking Down Barriers Between Text, Image, Audio and Video",
+        "info": "Comprehensive overview of Multimodal AI capabilities in 2025, covering unified vs modular architectures, cross-modal reasoning techniques, market value ($1.6B in 2024 with 32.7% CAGR through 2034), and leading models like GPT-4o and Google's Gemini"
+      },
+      "https://medium.com/@pradeepdas/the-fine-tuning-landscape-in-2025-a-comprehensive-analysis-d650d24bed97": {
+        "id": 14,
+        "publisher": "Medium",
+        "url": "https://medium.com/@pradeepdas/the-fine-tuning-landscape-in-2025-a-comprehensive-analysis-d650d24bed97",
+        "title": "The Fine-Tuning Landscape in 2025: A Comprehensive Analysis",
+        "info": "Detailed analysis of the fine-tuning landscape in 2025, covering Parameter-Efficient Fine-Tuning (PEFT), Constitutional AI, emerging trends in foundation models, model compression techniques, regulatory considerations, and cost-efficiency strategies"
+      },
+      "https://arxiv.org/abs/2504.04918": {
+        "id": 15,
+        "publisher": "arXiv",
+        "url": "https://arxiv.org/abs/2504.04918",
+        "title": "Constitution or Collapse? Exploring Constitutional AI with Llama 3-8B",
+        "info": "Research on Constitutional AI as an alignment technique, showing 40.8% reduction in Attack Success Rate in MT-Bench while noting potential model collapse risks in smaller models, demonstrating safety improvements through AI-generated feedback"
+      },
+      "https://www.wiz.io/academy/ai-compliance": {
+        "id": 16,
+        "publisher": "Wiz",
+        "url": "https://www.wiz.io/academy/ai-compliance",
+        "title": "AI Compliance in 2025: Definition, Standards, and Frameworks",
+        "info": "Comprehensive guide to AI compliance vs governance in 2025, covering NIST AI RMF, EU AI Act, GDPR, HIPAA regulations, enterprise implementation strategies, and security frameworks with statistics showing 85% of organizations using AI services"
+      },
+      "https://www.secondtalent.com/resources/ai-adoption-in-enterprise-statistics/": {
+        "id": 17,
+        "publisher": "SecondTalent",
+        "url": "https://www.secondtalent.com/resources/ai-adoption-in-enterprise-statistics/",
+        "title": "AI Adoption in Enterprise Statistics & Trends 2025",
+        "info": "Extensive enterprise AI adoption statistics showing 87% adoption in large enterprises, $6.5M average annual investment, ROI timelines, implementation challenges, industry-specific patterns, and future predictions through 2027"
+      },
+      "https://www.vellum.ai/blog/no-code-ai-workflow-automation-tools-guide": {
+        "id": 18,
+        "publisher": "Vellum AI",
+        "url": "https://www.vellum.ai/blog/no-code-ai-workflow-automation-tools-guide",
+        "title": "Top 11 No‑Code AI Workflow Automation Tools in 2025",
+        "info": "Analysis of top 11 no-code AI workflow automation tools in 2025, covering visual builders, drag-and-drop interfaces, enterprise governance features, market growth (31-38% CAGR, projected $25B by 2030), and platform comparison including Vellum AI, Zapier, and Lindy AI"
+      }
+    },
+    "MGX.dev Platform Analysis": {
+      "https://mgx.dev/": {
+        "id": 19,
+        "publisher": "MGX.dev",
+        "url": "https://mgx.dev/",
+        "title": "MGX (MetaGPT X) Official Website",
+        "info": "Official MGX platform overview, features, specifications, and core value proposition. No-code AI builder with multi-agent development team simulation, supporting web/mobile apps, visual interface, and deployment."
+      },
+      "https://mgx.dev/pricing": {
+        "id": 20,
+        "publisher": "MGX.dev",
+        "url": "https://mgx.dev/pricing",
+        "title": "MGX Pricing Plans",
+        "info": "Complete pricing structure with Free ($0), Pro ($15.8-70/mo), and Max ($79-300/mo) plans. Features credit-based system, storage limits, and deployment capabilities."
+      },
+      "https://mgx.dev/usecases": {
+        "id": 21,
+        "publisher": "MGX.dev",
+        "url": "https://mgx.dev/usecases",
+        "title": "MGX Use Cases and Features",
+        "info": "Comprehensive use cases spanning AI website building, dashboards, apps, games, and business automation. Target audiences include businesses, startups, developers, and individuals."
+      },
+      "https://support.mgx.dev/en/articles/12174667-changelog": {
+        "id": 22,
+        "publisher": "MGX.dev",
+        "url": "https://support.mgx.dev/en/articles/12174667-changelog",
+        "title": "MGX Changelog and Updates",
+        "info": "Recent platform updates from March-October 2025 including UI/UX improvements, new features (Iris AI agent, Race mode), pricing changes, and technical optimizations."
+      },
+      "https://www.producthunt.com/products/metagpt-x": {
+        "id": 23,
+        "publisher": "Product Hunt",
+        "url": "https://www.producthunt.com/products/metagpt-x",
+        "title": "MGX User Reviews and Ratings",
+        "info": "User reviews with 4.4/5 rating from 24 reviews. Users praise fast prototyping and AI team simulation but note context handling issues and integration limitations."
+      },
+      "https://sider.ai/blog/ai-tools/metagpt-review-2025-is-mgx-the-no-code-ai-agent-builder-you-ve-been-waiting-for": {
+        "id": 24,
+        "publisher": "Sider.ai",
+        "url": "https://sider.ai/blog/ai-tools/metagpt-review-2025-is-mgx-the-no-code-ai-agent-builder-you-ve-been-waiting-for",
+        "title": "MetaGPT Review 2025 - Technical Analysis",
+        "info": "Detailed technical review praising rapid prototyping and multi-agent approach but noting inconsistent code quality for complex features and need for human review."
+      },
+      "https://skywork.ai/skypage/ko/MetaGPT-X-(MGX)-Deep-Dive:-Why-It%E2%80%99s-the-Most-Lovable-AI-Co-developer-You%E2%80%99ll-Meet-in-2025/1972580997544996864": {
+        "id": 25,
+        "publisher": "Skywork.ai",
+        "url": "https://skywork.ai/skypage/ko/MetaGPT-X-(MGX)-Deep-Dive:-Why-It%E2%80%99s-the-Most-Lovable-AI-Co-developer-You%E2%80%99ll-Meet-in-2025/1972580997544996864",
+        "title": "MetaGPT X Deep Dive - Competitive Analysis",
+        "info": "Deep dive analysis comparing MGX to competitors like LangChain, AutoGen, and traditional coding tools. Highlights strengths in structured development and accessibility."
+      }
+    },
+    "Enterprise No-Code Platform Requirements Research": {
+      "https://kissflow.com/no-code/no-code-enterprise-tools-governance-security-scaling/": {
+        "id": 26,
+        "publisher": "Kissflow",
+        "url": "https://kissflow.com/no-code/no-code-enterprise-tools-governance-security-scaling/",
+        "title": "No-Code Enterprise Tools: Governance, Security & Scalability",
+        "info": "Comprehensive enterprise no-code platform requirements including security standards (SOC 2, ISO 27001, HIPAA), governance frameworks, scalability expectations, integration capabilities, and ROI statistics (200-300% ROI within 24 months)"
+      },
+      "https://www.blaze.tech/post/decoding-hipaa-compliance-in-no-code-app-development": {
+        "id": 27,
+        "publisher": "Blaze.tech",
+        "url": "https://www.blaze.tech/post/decoding-hipaa-compliance-in-no-code-app-development",
+        "title": "Decoding HIPAA Compliance in No-Code App Development",
+        "info": "HIPAA compliance requirements for no-code platforms including Privacy Rule, Security Rule, Breach Notification Rule, and Enforcement Rule; security features including SOC2 certified infrastructure, SSO, 2FA, and HITRUST e1 certification"
+      },
+      "https://www.linkedin.com/pulse/overcoming-enterprise-concerns-no-code-agilfx-rprye": {
+        "id": 28,
+        "publisher": "LinkedIn (AGIL f(x))",
+        "url": "https://www.linkedin.com/pulse/overcoming-enterprise-concerns-no-code-agilfx-rprye",
+        "title": "Overcoming Enterprise Concerns with No-Code",
+        "info": "Enterprise security concerns and solutions including SOC 2 Type II compliance, GDPR compliance, RBAC, data encryption (SSL/AES), authentication (OAuth 2.0, 2FA), audit logs, and dedicated hosting options"
+      },
+      "https://quixy.com/blog/iso-27001-certification/": {
+        "id": 29,
+        "publisher": "Quixy",
+        "url": "https://quixy.com/blog/iso-27001-certification/",
+        "title": "Why Quixy's ISO 27001 Certification is Important",
+        "info": "ISO 27001 certification requirements including information security policies, organization structure, human resource security, asset management, access control, cryptography, and 13 audit control areas for no-code platforms"
+      },
+      "https://www.maxio.com/blog/understanding-enterprise-pricing-models": {
+        "id": 30,
+        "publisher": "Maxio",
+        "url": "https://www.maxio.com/blog/understanding-enterprise-pricing-models",
+        "title": "Understanding Enterprise Pricing Models",
+        "info": "Enterprise pricing models including flat rate pricing, usage-based pricing, tiered pricing, per-user pricing, and freemium models with effectiveness considerations and strategic implications"
+      },
+      "https://www.vegam.ai/no-code/enterprise-solutions": {
+        "id": 31,
+        "publisher": "VegamAI",
+        "url": "https://www.vegam.ai/no-code/enterprise-solutions",
+        "title": "No Code for Enterprises: Corporate Platform Solutions",
+        "info": "Enterprise integration requirements extending beyond simple API connections to support complex data synchronization, real-time updates, legacy system integration, and ERP/CRM/HR platform connectivity"
+      },
+      "https://drapcode.com/multi-tenant": {
+        "id": 32,
+        "publisher": "DrapCode",
+        "url": "https://drapcode.com/multi-tenant",
+        "title": "Built Multi-tenant Web Apps without Coding",
+        "info": "Multi-tenant architecture requirements including shared schema, separate schema, and isolated database approaches; scalability, maintenance, data privacy, security, and resource allocation considerations"
+      },
+      "https://www.gep.com/blog/technology/saas-procurement-process-benefits-strategies-explained": {
+        "id": 33,
+        "publisher": "GEP",
+        "url": "https://www.gep.com/blog/technology/saas-procurement-process-benefits-strategies-explained",
+        "title": "SaaS Procurement: Process, Benefits, & Strategies for Enterprises",
+        "info": "SaaS procurement process including needs assessment, vendor evaluation, contract negotiation, implementation, and monitoring; vendor evaluation criteria covering functionality, pricing, security, and customer support"
+      },
+      "https://auditboard.com/blog/vendor-risk-questionnaire": {
+        "id": 34,
+        "publisher": "AuditBoard",
+        "url": "https://auditboard.com/blog/vendor-risk-questionnaire",
+        "title": "Vendor Risk Assessment Questionnaire: A Complete Guide",
+        "info": "Vendor security assessment questionnaire requirements covering cybersecurity practices, GDPR/HIPAA/ISO 27001/PCI DSS compliance, security controls, business continuity, data security, and fourth-party risk management"
+      },
+      "https://www.npifinancial.com/blog/12-questions-to-ask-when-negotiating-an-enterprise-software-agreement": {
+        "id": 35,
+        "publisher": "NPI Financial",
+        "url": "https://www.npifinancial.com/blog/12-questions-to-ask-when-negotiating-an-enterprise-software-agreement",
+        "title": "12 Questions to Ask When Negotiating an Enterprise Software Agreement",
+        "info": "Enterprise software contract negotiation including renewal timelines, market comparison, pricing flexibility, licensing options, competitor analysis, stakeholder alignment, usage visibility, and vendor risk assessment"
+      }
+    },
+    "No-Code Platforms Analysis 2025": {
+      "https://bubble.io/": {
+        "id": 36,
+        "publisher": "Bubble.io",
+        "url": "https://bubble.io/",
+        "title": "Bubble - AI-Powered No-Code Development Platform",
+        "info": "Comprehensive platform overview, AI-powered development features, native mobile app builder, full-stack capabilities, 5 million builders, 6 million apps built, 8 thousand plugins"
+      },
+      "https://bubble.io/pricing": {
+        "id": 37,
+        "publisher": "Bubble.io",
+        "url": "https://bubble.io/pricing",
+        "title": "Bubble Pricing Plans",
+        "info": "Free plan, Starter, Growth, Team, and Enterprise tiers with annual savings, workload add-ons, discounts for agencies, students, and non-profits"
+      },
+      "https://webflow.com/": {
+        "id": 38,
+        "publisher": "Webflow",
+        "url": "https://webflow.com/",
+        "title": "Webflow - Visual Website Builder",
+        "info": "AI-native platform features, 3.5 million users, comprehensive website building tools, design capabilities, performance metrics from major clients"
+      },
+      "https://webflow.com/pricing": {
+        "id": 39,
+        "publisher": "Webflow",
+        "url": "https://webflow.com/pricing",
+        "title": "Webflow Plans & Pricing",
+        "info": "Site plans from Free to Enterprise, Ecommerce plans, Workspace plans for teams and agencies, add-ons for AI, optimization, and localization features"
+      },
+      "https://webflow.com/feature/ai": {
+        "id": 40,
+        "publisher": "Webflow",
+        "url": "https://webflow.com/feature/ai",
+        "title": "Webflow AI Features & Capabilities",
+        "info": "Comprehensive AI integration across platform, AI Site Builder, SEO/AEO improvement, optimization tools, design assistant, code generation, content creation"
+      },
+      "https://retool.com/": {
+        "id": 41,
+        "publisher": "Retool",
+        "url": "https://retool.com/",
+        "title": "Retool - Build Internal Software Better",
+        "info": "Internal software development platform, AI integration, over 10,000 companies, customer success metrics from major brands like DoorDash and Ramp"
+      },
+      "https://retool.com/pricing": {
+        "id": 42,
+        "publisher": "Retool",
+        "url": "https://retool.com/pricing",
+        "title": "Retool Pricing Plans",
+        "info": "Free, Team, Business, and Enterprise tiers, AI prompting credits, agent pricing, workflow limits, self-hosting options, external user pricing"
+      },
+      "https://www.airtable.com/": {
+        "id": 43,
+        "publisher": "Airtable",
+        "url": "https://www.airtable.com/",
+        "title": "Airtable - AI-Native Platform",
+        "info": "AI-native app building platform, enterprise focus, HyperDB with 100M+ records, integration with OpenAI/Gemini/Llama/Anthropic, 500,000 teams"
+      },
+      "https://airtable.com/pricing": {
+        "id": 44,
+        "publisher": "Airtable",
+        "url": "https://airtable.com/pricing",
+        "title": "Airtable Pricing",
+        "info": "Free, Team ($20/seat), Business ($45/seat), Enterprise Scale plans, AI credits, portals, comprehensive feature breakdown with data limits"
+      },
+      "https://www.glideapps.com/": {
+        "id": 45,
+        "publisher": "Glide",
+        "url": "https://www.glideapps.com/",
+        "title": "Glide - No-Code App Builder",
+        "info": "Spreadsheet-to-app conversion, AI-powered applications, 100,000+ companies, industry applications across supply chain, retail, real estate"
+      },
+      "https://www.glideapps.com/pricing": {
+        "id": 46,
+        "publisher": "Glide",
+        "url": "https://www.glideapps.com/pricing",
+        "title": "Glide Pricing",
+        "info": "Free, Explorer, Maker, Business ($199/month), Enterprise tiers, usage limits, data sources, support levels, feature comparison"
+      },
+      "https://www.superblocks.com/blog/outsystems-pricing": {
+        "id": 47,
+        "publisher": "Superblocks",
+        "url": "https://www.superblocks.com/blog/outsystems-pricing",
+        "title": "OutSystems Pricing in 2025 Analysis",
+        "info": "Comprehensive OutSystems pricing breakdown, starts at $36,300/year, evaluation edition, subscription model, cost drivers, hidden costs"
+      }
+    }
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "meta": {
+    "name": "Enterprise No-Code AI Platform Design System",
+    "version": "1.0.0",
+    "style": "Modern Minimalism Premium",
+    "created": "2025-11-01",
+    "compatible": ["Tailwind CSS", "CSS Variables", "Figma Tokens", "Style Dictionary"]
+  },
+  "color": {
+    "primary": {
+      "50": { "value": "#E6F0FF", "type": "color" },
+      "100": { "value": "#CCE0FF", "type": "color" },
+      "500": { "value": "#0066FF", "type": "color", "description": "Main brand color - CTAs, links, focus" },
+      "600": { "value": "#0052CC", "type": "color", "description": "Active states, hover" },
+      "900": { "value": "#003D99", "type": "color", "description": "Dark mode accents" }
+    },
+    "neutral": {
+      "50": { "value": "#FAFAFA", "type": "color", "description": "Page background (light mode)" },
+      "100": { "value": "#F5F5F5", "type": "color", "description": "Card surfaces, elevated elements" },
+      "200": { "value": "#E5E5E5", "type": "color", "description": "Borders, dividers" },
+      "500": { "value": "#A3A3A3", "type": "color", "description": "Disabled text, placeholders" },
+      "700": { "value": "#404040", "type": "color", "description": "Secondary text - 8.6:1 contrast" },
+      "900": { "value": "#171717", "type": "color", "description": "Primary text - 16.5:1 contrast AAA" }
+    },
+    "semantic": {
+      "success": {
+        "500": { "value": "#10B981", "type": "color" },
+        "700": { "value": "#047857", "type": "color", "description": "Success text - 4.7:1 contrast" }
+      },
+      "warning": {
+        "500": { "value": "#F59E0B", "type": "color" },
+        "800": { "value": "#92400E", "type": "color", "description": "Warning text - 5.1:1 contrast" }
+      },
+      "error": {
+        "500": { "value": "#EF4444", "type": "color" },
+        "700": { "value": "#B91C1C", "type": "color", "description": "Error text - 5.5:1 contrast" }
+      }
+    },
+    "background": {
+      "page": { "value": "{color.neutral.50}", "type": "color", "description": "Main page background" },
+      "surface": { "value": "{color.neutral.100}", "type": "color", "description": "Cards, panels - 5% contrast from page" },
+      "elevated": { "value": "#FFFFFF", "type": "color", "description": "Modals, dropdowns, tooltips" }
+    },
+    "text": {
+      "primary": { "value": "{color.neutral.900}", "type": "color", "description": "Headings, body text" },
+      "secondary": { "value": "{color.neutral.700}", "type": "color", "description": "Captions, helper text" },
+      "disabled": { "value": "{color.neutral.500}", "type": "color", "description": "Disabled states" },
+      "inverse": { "value": "#FFFFFF", "type": "color", "description": "Text on dark backgrounds" }
+    },
+    "border": {
+      "default": { "value": "{color.neutral.200}", "type": "color" },
+      "focus": { "value": "{color.primary.500}", "type": "color" },
+      "error": { "value": "{color.semantic.error.500}", "type": "color" }
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "primary": { 
+        "value": "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+        "type": "fontFamily"
+      },
+      "mono": { 
+        "value": "'SF Mono', Consolas, 'Courier New', monospace",
+        "type": "fontFamily" 
+      }
+    },
+    "fontSize": {
+      "hero": { "value": "64px", "type": "dimension", "description": "Landing heroes, main headlines" },
+      "title": { "value": "48px", "type": "dimension", "description": "Section headers, modal titles" },
+      "subtitle": { "value": "32px", "type": "dimension", "description": "Panel headers, card titles" },
+      "large": { "value": "20px", "type": "dimension", "description": "Intro text, important descriptions" },
+      "body": { "value": "16px", "type": "dimension", "description": "Standard UI text, forms" },
+      "small": { "value": "14px", "type": "dimension", "description": "Captions, helper text" },
+      "caption": { "value": "12px", "type": "dimension", "description": "Timestamps, legal, tiny labels" }
+    },
+    "fontWeight": {
+      "regular": { "value": "400", "type": "number" },
+      "medium": { "value": "500", "type": "number", "description": "Nav links, tabs" },
+      "semibold": { "value": "600", "type": "number", "description": "Buttons, form labels" },
+      "bold": { "value": "700", "type": "number", "description": "Headings" }
+    },
+    "lineHeight": {
+      "tight": { "value": "1.1", "type": "number", "description": "Hero text" },
+      "heading": { "value": "1.3", "type": "number", "description": "Subtitles, card titles" },
+      "body": { "value": "1.5", "type": "number", "description": "Standard text, optimal readability" },
+      "relaxed": { "value": "1.6", "type": "number", "description": "Large body text" }
+    },
+    "letterSpacing": {
+      "tight": { "value": "-0.02em", "type": "dimension", "description": "Hero headlines" },
+      "normal": { "value": "0", "type": "dimension" },
+      "wide": { "value": "0.01em", "type": "dimension", "description": "Captions, all-caps" }
+    }
+  },
+  "spacing": {
+    "1": { "value": "8px", "type": "dimension", "description": "Tight inline spacing" },
+    "2": { "value": "16px", "type": "dimension", "description": "Standard element spacing" },
+    "3": { "value": "24px", "type": "dimension", "description": "Related group spacing" },
+    "4": { "value": "32px", "type": "dimension", "description": "Card padding minimum" },
+    "6": { "value": "48px", "type": "dimension", "description": "Section internal spacing" },
+    "8": { "value": "64px", "type": "dimension", "description": "Section boundaries" },
+    "12": { "value": "96px", "type": "dimension", "description": "Hero spacing, dramatic gaps" },
+    "16": { "value": "128px", "type": "dimension", "description": "Extra-dramatic spacing" }
+  },
+  "borderRadius": {
+    "sm": { "value": "8px", "type": "dimension", "description": "Small chips, badges" },
+    "md": { "value": "12px", "type": "dimension", "description": "Buttons, inputs" },
+    "lg": { "value": "16px", "type": "dimension", "description": "Cards, panels" },
+    "xl": { "value": "24px", "type": "dimension", "description": "Modals, large containers" },
+    "full": { "value": "9999px", "type": "dimension", "description": "Avatars, pill buttons" }
+  },
+  "boxShadow": {
+    "card": {
+      "value": "0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06)",
+      "type": "shadow",
+      "description": "Subtle elevation for cards"
+    },
+    "cardHover": {
+      "value": "0 10px 15px rgba(0, 0, 0, 0.1), 0 4px 6px rgba(0, 0, 0, 0.05)",
+      "type": "shadow",
+      "description": "Gentle lift on hover"
+    },
+    "modal": {
+      "value": "0 20px 25px rgba(0, 0, 0, 0.1), 0 10px 10px rgba(0, 0, 0, 0.04)",
+      "type": "shadow",
+      "description": "Prominent depth for modals"
+    },
+    "focus": {
+      "value": "0 0 0 3px rgba(0, 102, 255, 0.2)",
+      "type": "shadow",
+      "description": "Brand-colored focus ring"
+    }
+  },
+  "animation": {
+    "duration": {
+      "fast": { "value": "200ms", "type": "duration", "description": "Button clicks, quick hovers" },
+      "normal": { "value": "250ms", "type": "duration", "description": "Most transitions" },
+      "slow": { "value": "300ms", "type": "duration", "description": "Modals, drawers, page transitions" }
+    },
+    "easing": {
+      "default": { "value": "ease-out", "type": "cubicBezier", "description": "90% of cases - natural deceleration" },
+      "elegant": { "value": "ease-in-out", "type": "cubicBezier", "description": "Smooth start and end" }
+    }
+  },
+  "components": {
+    "navigation": {
+      "height": { "value": "64px", "type": "dimension" },
+      "logoHeight": { "value": "32px", "type": "dimension" },
+      "actionButtonHeight": { "value": "40px", "type": "dimension" },
+      "avatarSize": { "value": "32px", "type": "dimension" }
+    },
+    "button": {
+      "primary": {
+        "height": { "value": "48px", "type": "dimension" },
+        "paddingX": { "value": "16px", "type": "dimension" },
+        "borderRadius": { "value": "{borderRadius.md}", "type": "dimension" },
+        "fontSize": { "value": "{typography.fontSize.body}", "type": "dimension" },
+        "fontWeight": { "value": "{typography.fontWeight.semibold}", "type": "number" },
+        "backgroundColor": { "value": "{color.primary.500}", "type": "color" },
+        "textColor": { "value": "{color.text.inverse}", "type": "color" }
+      },
+      "secondary": {
+        "borderWidth": { "value": "2px", "type": "dimension" },
+        "borderColor": { "value": "{color.border.default}", "type": "color" },
+        "textColor": { "value": "{color.text.secondary}", "type": "color" }
+      },
+      "icon": {
+        "size": { "value": "40px", "type": "dimension" },
+        "padding": { "value": "8px", "type": "dimension" },
+        "iconSize": { "value": "24px", "type": "dimension" }
+      }
+    },
+    "card": {
+      "padding": { "value": "{spacing.4}", "type": "dimension", "description": "32px minimum" },
+      "borderRadius": { "value": "{borderRadius.lg}", "type": "dimension" },
+      "backgroundColor": { "value": "{color.background.surface}", "type": "color" },
+      "borderColor": { "value": "{color.border.default}", "type": "color" },
+      "borderWidth": { "value": "1px", "type": "dimension" },
+      "shadow": { "value": "{boxShadow.card}", "type": "shadow" },
+      "shadowHover": { "value": "{boxShadow.cardHover}", "type": "shadow" }
+    },
+    "input": {
+      "height": { "value": "48px", "type": "dimension" },
+      "paddingX": { "value": "12px", "type": "dimension" },
+      "borderRadius": { "value": "{borderRadius.md}", "type": "dimension" },
+      "borderWidth": { "value": "1px", "type": "dimension" },
+      "borderColor": { "value": "{color.border.default}", "type": "color" },
+      "fontSize": { "value": "{typography.fontSize.body}", "type": "dimension" },
+      "backgroundColor": { "value": "#FFFFFF", "type": "color" },
+      "focusShadow": { "value": "{boxShadow.focus}", "type": "shadow" }
+    },
+    "sidebar": {
+      "widthLeft": { "value": "320px", "type": "dimension", "description": "Component library" },
+      "widthRight": { "value": "360px", "type": "dimension", "description": "Properties panel" },
+      "widthCollapsed": { "value": "64px", "type": "dimension", "description": "Icon-only mode" },
+      "backgroundColor": { "value": "{color.background.surface}", "type": "color" },
+      "borderColor": { "value": "{color.border.default}", "type": "color" }
+    },
+    "canvas": {
+      "backgroundColor": { "value": "{color.background.page}", "type": "color" },
+      "gridColor": { "value": "{color.neutral.200}", "type": "color" },
+      "gridSize": { "value": "16px", "type": "dimension" },
+      "selectionColor": { "value": "{color.primary.500}", "type": "color" },
+      "selectionWidth": { "value": "2px", "type": "dimension" }
+    }
+  },
+  "breakpoints": {
+    "sm": { "value": "640px", "type": "dimension", "description": "Mobile landscape" },
+    "md": { "value": "768px", "type": "dimension", "description": "Tablet portrait" },
+    "lg": { "value": "1024px", "type": "dimension", "description": "Tablet landscape" },
+    "xl": { "value": "1280px", "type": "dimension", "description": "Desktop" },
+    "2xl": { "value": "1536px", "type": "dimension", "description": "Large desktop" }
+  },
+  "containerMaxWidth": {
+    "xl": { "value": "1400px", "type": "dimension", "description": "Generous horizontal space" },
+    "lg": { "value": "1200px", "type": "dimension" },
+    "md": { "value": "100%", "type": "dimension", "description": "Fluid on tablet" }
+  },
+  "accessibility": {
+    "minTouchTarget": { "value": "44px", "type": "dimension", "description": "Apple HIG minimum" },
+    "preferredTouchTarget": { "value": "48px", "type": "dimension", "description": "More comfortable" },
+    "focusRingWidth": { "value": "3px", "type": "dimension" },
+    "contrastRatios": {
+      "aa": { "value": "4.5", "type": "number", "description": "Minimum for body text" },
+      "aaLarge": { "value": "3.0", "type": "number", "description": "Large text ≥18pt" },
+      "aaa": { "value": "7.0", "type": "number", "description": "Enhanced contrast" }
+    }
+  },
+  "darkMode": {
+    "background": {
+      "page": { "value": "#0A0A0A", "type": "color" },
+      "surface": { "value": "#171717", "type": "color" },
+      "elevated": { "value": "#262626", "type": "color" }
+    },
+    "text": {
+      "primary": { "value": "#FAFAFA", "type": "color" },
+      "secondary": { "value": "#A3A3A3", "type": "color" }
+    },
+    "border": {
+      "default": { "value": "#404040", "type": "color" }
+    },
+    "primary": {
+      "500": { "value": "#3B82F6", "type": "color", "description": "Slightly lighter blue for dark backgrounds" }
+    }
+  }
+}

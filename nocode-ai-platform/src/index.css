@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+  }
+
+  * {
+    @apply border-neutral-200;
+  }
+  
+  body {
+    @apply bg-bg-page text-neutral-900 font-sans;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer utilities {
+  .text-primary {
+    @apply text-neutral-900;
+  }
+  
+  .text-secondary {
+    @apply text-neutral-700;
+  }
+  
+  .text-disabled {
+    @apply text-neutral-500;
+  }
+  
+  .bg-page {
+    @apply bg-bg-page;
+  }
+  
+  .bg-surface {
+    @apply bg-bg-surface;
+  }
+  
+  .bg-elevated {
+    @apply bg-bg-elevated;
+  }
+  
+  /* Micro-interactions */
+  .interactive-button {
+    @apply transition-all duration-normal ease-out;
+  }
+  
+  .interactive-button:hover {
+    @apply -translate-y-0.5 scale-[1.02] shadow-card-hover;
+  }
+  
+  .interactive-card {
+    @apply transition-all duration-normal ease-out;
+  }
+  
+  .interactive-card:hover {
+    @apply -translate-y-1 scale-[1.02] shadow-card-hover;
+  }
+  
+  /* Focus styles for accessibility */
+  .focus-ring {
+    @apply focus:outline-none focus:ring-0 focus:shadow-focus;
+  }
+  
+  /* Grid pattern for canvas */
+  .canvas-grid {
+    background-image: 
+      linear-gradient(to right, #E5E5E5 1px, transparent 1px),
+      linear-gradient(to bottom, #E5E5E5 1px, transparent 1px);
+    background-size: 16px 16px;
+  }
+  
+  /* Reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
